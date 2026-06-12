@@ -1,0 +1,17 @@
+[
+    {
+        "name": "food",
+        "amount": 50.0,
+        "category": "snack"
+    },
+    {
+        "name": "transport",
+        "amount": 20.0,
+        "category": "travel"
+    },
+    {
+        "name": "shopping",
+        "amount": 200.0,
+        "category": "clothes"
+    }
+]
