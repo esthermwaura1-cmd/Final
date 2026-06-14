@@ -13,5 +13,10 @@
         "name": "shopping",
         "amount": 200.0,
         "category": "clothes"
+    },
+    {
+        "name": "shopping",
+        "amount": 500.0,
+        "category": "cloathing"
     }
 ]

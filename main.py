@@ -72,34 +72,40 @@ def total_expenses():
 
 def menu():
     while True:
+
         print("\n===== EXPENSE TRACKER =====")
-        print("1. Add Expense")
-        print("2. View Expenses")
-        print("3. Delete Expense")
-        print("4. Show Total")
-        print("5. Exit")
-        print("6. Edit Expense")
+        print("1. Add Expense - Save a new expense")
+        print("2. View Expenses - Display all saved expenses")
+        print("3. Delete Expense - Remove an expense")
+        print("4. Show Total - Calculate total spending")
+        print("5. Exit - Close the application")
+        print("6. Edit Expense - Change an existing expense")
 
         choice = input("Choose an option: ")
 
         if choice == "1":
             add_expense()
+
         elif choice == "2":
             view_expenses()
+
         elif choice == "3":
             delete_expense()
+
         elif choice == "4":
             total_expenses()
+
         elif choice == "5":
             break
+
         elif choice == "6":
             edit_expense()
+
         else:
             print("Invalid choice")
 
 
 menu()
-
 def edit_expense():
     expenses = load_expenses()
 
